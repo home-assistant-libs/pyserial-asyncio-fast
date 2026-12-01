@@ -11,6 +11,11 @@ https://github.com/python/cpython/blob/b89b838ebc817e5fbffad1ad8e1a85aa2d9f3113/
 
 This can significantly reduce overhead since the asyncio writer is no longer added and removed frequently.
 
+.. note::
+   This package uses the ``serial_asyncio_fast`` import namespace. When adapting
+   examples from the upstream ``pyserial-asyncio`` documentation, use
+   ``serial_asyncio_fast`` instead of ``serial_asyncio``.
+
 Documentation
 =============
 
